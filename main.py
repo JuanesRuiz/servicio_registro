@@ -3,7 +3,7 @@ import requests
 
 app = Flask(__name__)
 
-VALIDACION_URL = "https://servicio-validacion.onrender.com/validar"
+VALIDACION_URL = "https://servicio-validacion-n757.onrender.com/validar"
 
 @app.route('/registro', methods=['POST'])
 def registro():
@@ -20,3 +20,4 @@ def registro():
     })
 
 # ❌ No pongas app.run()
+
